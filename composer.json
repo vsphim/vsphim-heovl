@@ -1,0 +1,33 @@
+{
+    "name": "vsphim/theme-heovl",
+    "description": "Vsphim's heovl theme",
+    "type": "library",
+    "authors": [
+        {
+            "name": "vsphim",
+            "email": "vsphim@gmail.com"
+        }
+    ],
+    "require": {
+        "laravel/framework": "^6|^7|^8",
+        "ckfinder/ckfinder-laravel-package": "v3.5.2.1",
+        "vsphim/vsphim-core": "^1.0.0",
+        "jenssegers/agent": "^2.6"
+    },
+    "license": "MIT",
+    "autoload": {
+        "psr-4": {
+            "Vsphim\\ThemeHeovl\\": "src/",
+            "Vsphim\\ThemeHeovl\\Database\\Factories\\": "database/factories/",
+            "Vsphim\\ThemeHeovl\\Database\\Seeders\\": "database/seeders/"
+        }
+    },
+    "extra": {
+        "laravel": {
+            "providers": [
+                "Vsphim\\ThemeHeovl\\ThemeHeovlServiceProvider"
+            ]
+        }
+    },
+    "minimum-stability": "stable"
+}
