@@ -1,5 +1,5 @@
 {
-    "name": "vsphim/theme-heovl",
+    "name": "vsphim2/theme-heovl",
     "description": "Vsphim's heovl theme",
     "type": "library",
     "authors": [
@@ -11,7 +11,7 @@
     "require": {
         "laravel/framework": "^6|^7|^8",
         "ckfinder/ckfinder-laravel-package": "v3.5.2.1",
-        "vsphim/vsphim-core": "^1.0.0",
+        "vsphim2/vsphim-core": "^1.0.0",
         "jenssegers/agent": "^2.6"
     },
     "license": "MIT",
